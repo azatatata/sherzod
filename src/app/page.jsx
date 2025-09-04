@@ -32,7 +32,7 @@ const HomePage = () => {
     },
     {
       id: 2,
-      name: "Mazda CX-5 2025", 
+      name: "Mazda CX-5 2025",
       specs: "2.5 л., 155 л.с.",
       price: "2 450 000 ₽",
       image: "/images/img_image.png",
@@ -45,7 +45,7 @@ const HomePage = () => {
     {
       id: 3,
       name: "Mazda CX-5 2025",
-      specs: "2.5 л., 155 л.с.", 
+      specs: "2.5 л., 155 л.с.",
       price: "2 450 000 ₽",
       image: "/images/img_image.png",
       features: [
@@ -58,7 +58,7 @@ const HomePage = () => {
       id: 4,
       name: "Mazda CX-5 2025",
       specs: "2.5 л., 155 л.с.",
-      price: "2 450 000 ₽", 
+      price: "2 450 000 ₽",
       image: "/images/img_image.png",
       features: [
         { icon: "/images/img_vector_gray_900.svg", text: "Без пробега" },
@@ -95,7 +95,7 @@ const HomePage = () => {
       id: 2,
       title: "Спасибо, братухи",
       text: "Никогда не думал, что заказ автомобиля будет настолько простым и удобным. От предоплаты до получения прошло всего лишь 45 дней! Жена и дети довольны, особенно с такими ценниками на китайцев с их качеством",
-      author: "Шерзод \"Тигр\"\nМирзахамдамов", 
+      author: "Шерзод \"Тигр\"\nМирзахамдамов",
       car: "Hyundai Palisade\n2022",
       avatar: "/images/img_team3_150x150_jpg.png"
     },
@@ -104,7 +104,7 @@ const HomePage = () => {
       title: "Спасибо, братухи",
       text: "Никогда не думал, что заказ автомобиля будет настолько простым и удобным. От предоплаты до получения прошло всего лишь 45 дней! Жена и дети довольны, особенно с такими ценниками на китайцев с их качеством",
       author: "Шерзод \"Тигр\"\nМирзахамдамов",
-      car: "Hyundai Palisade\n2022", 
+      car: "Hyundai Palisade\n2022",
       avatar: "/images/img_team3_150x150_jpg.png"
     }
   ];
@@ -123,7 +123,7 @@ const HomePage = () => {
       description: "Здесь будет текст о том, какие мы пиздатые и умные и охуенные пацаны приблизительно на три абзаца"
     },
     {
-      icon: "/images/img_vector_white_a700_50x50.svg", 
+      icon: "/images/img_vector_white_a700_50x50.svg",
       title: "Гарантируем цену и то, что она не увеличится",
       description: "Здесь будет текст о том, какие мы пиздатые и умные и охуенные пацаны приблизительно на три абзаца"
     },
@@ -134,7 +134,7 @@ const HomePage = () => {
     },
     {
       icon: "/images/img_vector_50x50.svg",
-      title: "Прямые поставки авто,\nбез участия третьих лиц", 
+      title: "Прямые поставки авто,\nбез участия третьих лиц",
       description: "Здесь будет текст о том, какие мы пиздатые и умные и охуенные пацаны приблизительно на три абзаца"
     }
   ];
@@ -142,9 +142,9 @@ const HomePage = () => {
   return (
     <div className="w-full bg-figma-white flex flex-col gap-figma-2xl sm:gap-figma-3xl lg:gap-[96px] justify-start items-center">
       {/* Hero Section */}
-      <section className="w-full relative overflow-hidden">
+      <section className="w-full relative overflow-visible">
         <div className="absolute inset-0 bg-hero-shape" />
-        <div className="relative z-10 bg-figma-hero">
+        <div className="relative z-10 bg-figma-hero bg-gradient-hero">
           <Header />
           <div className="w-full flex flex-col justify-center items-center px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16">
             <div className="w-full container-figma flex flex-col gap-6 sm:gap-8 lg:gap-12 justify-start items-center">
@@ -152,7 +152,7 @@ const HomePage = () => {
               <h1 className="text-3xl sm:text-5xl lg:text-figma-4xl font-gilroy font-medium leading-tight text-center text-figma-primary max-w-4xl">
                 Автомобили под заказ<br />из Южной Кореи и Китая
               </h1>
-              
+
               {/* Search Filters */}
               <div className="w-full max-w-4xl flex flex-col gap-4 sm:gap-0 sm:flex-row justify-center items-stretch border border-figma-medium rounded-figma-2xl bg-figma-white p-2">
                 {/* Manufacturer Filter */}
@@ -162,10 +162,10 @@ const HomePage = () => {
                   </span>
                   <div className="w-2 h-2 border-t-2 border-l-2 border-figma-primary transform rotate-45 -translate-y-1" />
                 </div>
-                
+
                 {/* Divider */}
                 <div className="hidden sm:block w-px bg-figma-medium self-stretch my-2" />
-                
+
                 {/* Model Filter */}
                 <div className="flex-1 flex flex-row justify-between items-center px-4 sm:px-6 py-3 sm:py-4 min-h-[48px]">
                   <span className="text-sm sm:text-base lg:text-figma-lg font-inter font-normal text-figma-primary">
@@ -173,10 +173,10 @@ const HomePage = () => {
                   </span>
                   <div className="w-2 h-2 border-t-2 border-l-2 border-figma-primary transform rotate-45 -translate-y-1" />
                 </div>
-                
+
                 {/* Divider */}
                 <div className="hidden sm:block w-px bg-figma-medium self-stretch my-2" />
-                
+
                 {/* Engine Filter */}
                 <div className="flex-1 flex flex-row justify-between items-center px-4 sm:px-6 py-3 sm:py-4 min-h-[48px]">
                   <span className="text-sm sm:text-base lg:text-figma-lg font-inter font-normal text-figma-primary">
@@ -184,10 +184,10 @@ const HomePage = () => {
                   </span>
                   <div className="w-2 h-2 border-t-2 border-l-2 border-figma-primary transform rotate-45 -translate-y-1" />
                 </div>
-                
+
                 {/* Divider */}
                 <div className="hidden sm:block w-px bg-figma-medium self-stretch my-2" />
-                
+
                 {/* Search Button */}
                 <div className="flex-shrink-0">
                   <Button
@@ -204,13 +204,13 @@ const HomePage = () => {
                   </Button>
                 </div>
               </div>
-              
+
               {/* Hero Car Image */}
               <div className="w-full flex justify-center items-center mt-4 sm:mt-8 lg:mt-12">
                 <div className="w-full max-w-xs sm:max-w-lg lg:max-w-4xl">
-                  <img 
-                    src="/images/img_car_image.png" 
-                    alt="Car" 
+                  <img
+                    src="/images/img_car_image.png"
+                    alt="Car"
                     className="w-full h-auto object-contain"
                   />
                 </div>
@@ -231,9 +231,9 @@ const HomePage = () => {
               Смотреть все
             </span>
             <div className="flex flex-col justify-start items-center bg-figma-primary rounded-figma-xs p-[2px] sm:p-[4px] ml-[2px] sm:ml-[4px]">
-              <img 
-                src="/images/img_vector.svg" 
-                alt="Arrow" 
+              <img
+                src="/images/img_vector.svg"
+                alt="Arrow"
                 className="w-[3px] sm:w-[6px] h-[3px] sm:h-[6px]"
               />
             </div>
@@ -243,8 +243,8 @@ const HomePage = () => {
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[19px] sm:gap-[28px] lg:gap-[38px]">
           {carData?.map((car) => (
             <div key={car?.id} className="flex flex-col gap-figma-md sm:gap-[21px] lg:gap-[28px] justify-start items-center w-full max-w-[346px] mx-auto border border-figma-light rounded-figma-4xl bg-figma-white">
-              <img 
-                src={car?.image} 
+              <img
+                src={car?.image}
                 alt={car?.name}
                 className="w-full h-[109px] sm:h-[163px] lg:h-[218px] object-cover rounded-t-[50px]"
               />
@@ -260,8 +260,8 @@ const HomePage = () => {
                 <div className="flex flex-row gap-figma-xs sm:gap-[7px] lg:gap-figma-sm justify-start items-center w-full">
                   {car?.features?.map((feature, index) => (
                     <div key={index} className="flex flex-col gap-figma-xs sm:gap-[9px] lg:gap-[12px] justify-start items-center bg-figma-gray-100 rounded-figma-md p-[7px] sm:p-figma-sm lg:p-figma-md flex-1">
-                      <img 
-                        src={feature?.icon} 
+                      <img
+                        src={feature?.icon}
                         alt={feature?.text}
                         className="w-[9px] sm:w-[13px] lg:w-[18px] h-[9px] sm:h-[13px] lg:h-[18px]"
                       />
@@ -342,9 +342,9 @@ const HomePage = () => {
             <span className="text-figma-sm sm:text-figma-base lg:text-figma-lg font-inter-tight font-medium leading-[14px] sm:leading-[16px] lg:leading-[19px] text-right text-figma-secondary self-center">
               Смотреть все
             </span>
-            <img 
-              src="/images/img_vector_black_900_01.svg" 
-              alt="Arrow" 
+            <img
+              src="/images/img_vector_black_900_01.svg"
+              alt="Arrow"
               className="w-figma-xs sm:w-[9px] lg:w-[12px] h-figma-xs sm:h-[9px] lg:h-[12px] ml-figma-xs sm:ml-[7px] lg:ml-figma-sm"
             />
           </div>
@@ -352,8 +352,8 @@ const HomePage = () => {
         <div className="w-full grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-figma-md sm:gap-[22px] lg:gap-figma-xl">
           {manufacturers?.map((manufacturer, index) => (
             <div key={index} className="flex flex-col gap-figma-sm sm:gap-figma-md lg:gap-figma-lg justify-start items-center border border-figma-gray rounded-figma-4xl bg-figma-white p-figma-xl sm:p-[45px] lg:p-[60px]">
-              <img 
-                src={manufacturer?.logo} 
+              <img
+                src={manufacturer?.logo}
                 alt={manufacturer?.name}
                 className="w-full max-w-[77px] sm:max-w-[115px] lg:max-w-[154px] h-[40px] sm:h-[60px] lg:h-[80px] object-contain"
               />
@@ -388,9 +388,9 @@ const HomePage = () => {
 
       {/* Consultation Section */}
       <section className="w-full container-figma flex flex-row justify-between items-center">
-        <img 
-          src="/images/img_img.png" 
-          alt="Consultation" 
+        <img
+          src="/images/img_img.png"
+          alt="Consultation"
           className="w-full max-w-[355px] sm:max-w-[532px] lg:max-w-[710px] h-[276px] sm:h-[414px] lg:h-[552px] object-cover rounded-figma-4xl"
         />
         <div className="flex flex-col gap-[20px] sm:gap-[30px] lg:gap-[40px] justify-start items-start w-[38%] mr-[45px] sm:mr-[67px] lg:mr-[90px]">
@@ -405,9 +405,9 @@ const HomePage = () => {
           <div className="flex flex-col gap-[7px] sm:gap-[10px] lg:gap-[14px] justify-start items-start w-full">
             <div className="flex flex-row justify-start items-center w-full">
               <div className="flex flex-col justify-start items-center bg-figma-primary rounded-figma-xs">
-                <img 
-                  src="/images/img_symbol.svg" 
-                  alt="Check" 
+                <img
+                  src="/images/img_symbol.svg"
+                  alt="Check"
                   className="w-[12px] sm:w-[18px] lg:w-[24px] h-[12px] sm:h-[18px] lg:h-[24px]"
                 />
               </div>
@@ -418,9 +418,9 @@ const HomePage = () => {
             <div className="flex flex-col gap-[7px] sm:gap-[10px] lg:gap-[14px] w-full mr-[49px] sm:mr-[73px] lg:mr-[98px]">
               <div className="flex flex-row justify-center items-center">
                 <div className="flex flex-col justify-start items-center bg-figma-primary rounded-figma-xs">
-                  <img 
-                    src="/images/img_symbol.svg" 
-                    alt="Check" 
+                  <img
+                    src="/images/img_symbol.svg"
+                    alt="Check"
                     className="w-[12px] sm:w-[18px] lg:w-[24px] h-[12px] sm:h-[18px] lg:h-[24px]"
                   />
                 </div>
@@ -430,9 +430,9 @@ const HomePage = () => {
               </div>
               <div className="flex flex-row gap-[5px] sm:gap-[7px] lg:gap-[10px] justify-center items-center">
                 <div className="flex flex-col justify-start items-center bg-figma-primary rounded-figma-xs">
-                  <img 
-                    src="/images/img_symbol.svg" 
-                    alt="Check" 
+                  <img
+                    src="/images/img_symbol.svg"
+                    alt="Check"
                     className="w-[12px] sm:w-[18px] lg:w-[24px] h-[12px] sm:h-[18px] lg:h-[24px]"
                   />
                 </div>
@@ -461,9 +461,9 @@ const HomePage = () => {
       <section className="w-full container-figma flex flex-row justify-center items-center bg-figma-primary rounded-figma-4xl bg-figma-car-type p-[25px] sm:p-[37px] lg:p-[50px]">
         <div className="w-full flex flex-col gap-[15px] sm:gap-[22px] lg:gap-[30px] justify-start items-center">
           <div className="w-full flex flex-row gap-[15px] sm:gap-[22px] lg:gap-[30px] justify-center items-center shadow-[2px_2px_20px_#0000003f] bg-figma-white rounded-figma-4xl p-[15px] sm:p-[22px] lg:p-[30px]">
-            <img 
-              src="/images/img_image_310x310.png" 
-              alt="Search Car" 
+            <img
+              src="/images/img_image_310x310.png"
+              alt="Search Car"
               className="w-[155px] sm:w-[232px] lg:w-[310px] h-[155px] sm:h-[232px] lg:h-[310px] object-cover"
             />
             <div className="flex flex-col gap-[16px] sm:gap-[24px] lg:gap-[32px] justify-start items-start w-[54%]">
@@ -513,9 +513,9 @@ const HomePage = () => {
           {whyUsFeatures?.map((feature, index) => (
             <div key={index} className="flex flex-col gap-[12px] sm:gap-[18px] lg:gap-[24px] justify-start items-start w-full max-w-[360px] mx-auto border border-figma-medium rounded-figma-4xl bg-figma-white p-[25px] sm:p-[37px] lg:p-[50px] px-[20px] sm:px-[30px] lg:px-[40px]">
               <div className="flex flex-col justify-start items-center bg-figma-primary rounded-figma-xs sm:rounded-figma-sm lg:rounded-figma-md p-[10px] sm:p-[15px] lg:p-[20px]">
-                <img 
-                  src={feature?.icon} 
-                  alt="Feature" 
+                <img
+                  src={feature?.icon}
+                  alt="Feature"
                   className="w-[23px] sm:w-[34px] lg:w-[46px] h-[25px] sm:h-[37px] lg:h-[50px] object-contain"
                 />
               </div>
@@ -550,9 +550,9 @@ const HomePage = () => {
                   <h3 className="text-[15px] sm:text-[17px] lg:text-[20px] font-inter-tight font-medium leading-[18px] sm:leading-[21px] lg:leading-[25px] text-left text-figma-secondary">
                     {testimonial?.title}
                   </h3>
-                  <img 
-                    src="/images/img_icon_black_900.svg" 
-                    alt="Quote" 
+                  <img
+                    src="/images/img_icon_black_900.svg"
+                    alt="Quote"
                     className="w-[18px] sm:w-[27px] lg:w-[36px] h-[13px] sm:h-[19px] lg:h-[26px]"
                   />
                 </div>
@@ -561,9 +561,9 @@ const HomePage = () => {
                 </p>
                 <div className="flex flex-row justify-start items-center w-full">
                   <div className="flex flex-row justify-center items-center flex-1">
-                    <img 
-                      src={testimonial?.avatar} 
-                      alt="Avatar" 
+                    <img
+                      src={testimonial?.avatar}
+                      alt="Avatar"
                       className="w-[30px] sm:w-[45px] lg:w-[60px] h-[30px] sm:h-[45px] lg:h-[60px] object-cover rounded-figma-4xl sm:rounded-figma-6xl lg:rounded-figma-8xl"
                     />
                     <span className="text-[11px] sm:text-[13px] lg:text-[15px] font-inter font-normal leading-[15px] sm:leading-[17px] lg:leading-[20px] text-left text-figma-secondary ml-[7px] sm:ml-[10px] lg:ml-[14px]">
@@ -588,8 +588,8 @@ const HomePage = () => {
         <div className="w-full max-w-[1500px] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[50px] sm:gap-[75px] lg:gap-[100px]">
           {teamMembers?.map((member, index) => (
             <div key={index} className="flex flex-col gap-[16px] sm:gap-[24px] lg:gap-[32px] justify-start items-center w-full max-w-[300px] mx-auto">
-              <img 
-                src={member?.image} 
+              <img
+                src={member?.image}
                 alt={member?.name}
                 className="w-[150px] sm:w-[225px] lg:w-[300px] h-[150px] sm:h-[225px] lg:h-[300px] object-cover rounded-figma-4xl sm:rounded-figma-6xl lg:rounded-figma-8xl"
               />
@@ -642,9 +642,9 @@ const HomePage = () => {
       <section className="w-full bg-figma-footer py-[50px] sm:py-[75px] lg:py-[100px]">
         <div className="w-full container-figma flex flex-row justify-center items-center px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-[8px] sm:gap-[12px] lg:gap-[16px] justify-start items-start flex-1">
-            <img 
-              src="/images/img_logo_white_a700.svg" 
-              alt="MGK Logo" 
+            <img
+              src="/images/img_logo_white_a700.svg"
+              alt="MGK Logo"
               className="w-[87px] sm:w-[130px] lg:w-[174px] h-[15px] sm:h-[22px] lg:h-[30px]"
             />
             <h2 className="text-figma-2xl sm:text-[33px] lg:text-figma-3xl font-gilroy font-medium leading-[22px] sm:leading-[33px] lg:leading-[45px] text-left text-figma-white">
